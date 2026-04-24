@@ -1,0 +1,6 @@
+firebase_key.json
+*.json
+__pycache__/
+dist/
+build/
+*.pyc
